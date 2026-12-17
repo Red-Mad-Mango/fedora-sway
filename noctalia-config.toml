@@ -48,10 +48,6 @@ enabled = true
     [hot_corners.top_left]
     action = "control_center"
 
-[location]
-address = "chandigarh, India"
-sunset = "06:00"
-
 [lockscreen]
 wallpaper = "/home/jackfruit/Pictures/Wallpapers/Minimal/M16.png"
 
